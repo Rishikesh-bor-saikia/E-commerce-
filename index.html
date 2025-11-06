@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechGear Store — Computer Accessories</title>
+  <meta name="description" content="Shop keyboards, mice, headsets, monitors, storage and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true"></div>
+        <a href="#home" aria-label="Gaming Gear">Gaming Gear</a>
+      </div>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#featured">Products</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="cart-btn" id="openCart" aria-label="Open shopping cart">
+        <span>Cart</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="home" class="container">
+    <section class="hero">
+      <div>
+        <h1>Premium Computer Accessories</h1>
+        <p>Discover high-performance keyboards, precision mice, immersive headsets, crystal-clear monitors, and fast storage — curated for gamers, creators, and pros.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#featured">Shop Now</a>
+          <a class="btn btn-outline" href="#categories">Browse Categories</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-hidden="true">
+        <div class="hero-item">
+          <h3>Mechanical Keyboards</h3>
+          <p>Tactile precision for every keystroke</p>
+        </div>
+        <div class="hero-item">
+          <h3>Ergonomic Mice</h3>
+          <p>Comfort and control all day long</p>
+        </div>
+        <div class="hero-item">
+          <h3>Pro Headsets</h3>
+          <p>Crystal-clear comms and immersive audio</p>
+        </div>
+        <div class="hero-item">
+          <h3>4K Monitors</h3>
+          <p>Sharper pixels, better focus</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="categories" class="section">
+      <h2>Shop by Category</h2>
+      <div class="categories">
+        <div class="category" data-filter="Keyboards">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=300&h=200&fit=crop" alt="Keyboards" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+            <div class="fallback" style="display:none">⌨️</div>
+          </div>
+          <div>
+            <strong>Keyboards</strong>
+            <div class="muted">Mechanical and wireless</div>
+          </div>
+        </div>
+        <div class="category" data-filter="Mice">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?w=300&h=200&fit=crop" alt="Mice" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+            <div class="fallback" style="display:none">🖱️</div>
+          </div>
+          <div>
+            <strong>Mice</strong>
+            <div class="muted">Ergonomic and gaming</div>
+          </div>
+        </div>
+        <div class="category" data-filter="Headsets">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&h=200&fit=crop" alt="Headsets" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+            <div class="fallback" style="display:none">🎧</div>
+          </div>
+          <div>
+            <strong>Headsets</strong>
+            <div class="muted">Wired and wireless</div>
+          </div>
+        </div>
+        <div class="category" data-filter="Monitors">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=300&h=200&fit=crop" alt="Monitors" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+            <div class="fallback" style="display:none">🖥️</div>
+          </div>
+          <div>
+            <strong>Monitors</strong>
+            <div class="muted">1080p, 1440p, 4K</div>
+          </div>
+        </div>
+        <div class="category" data-filter="Storage">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?w=300&h=200&fit=crop" alt="Storage" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+            <div class="fallback" style="display:none">💾</div>
+          </div>
+          <div>
+            <strong>Storage</strong>
+            <div class="muted">SSD and external</div>
+          </div>
+        </div>
+        <div class="category" data-filter="Accessories">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1587825147138-346c006f4b19?w=300&h=200&fit=crop" alt="Accessories" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+            <div class="fallback" style="display:none">🔌</div>
+          </div>
+          <div>
+            <strong>Accessories</strong>
+            <div class="muted">Hubs, cables, stands</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured" class="section">
+      <div style="display:flex; align-items:center; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+        <h2 style="margin:0">Featured Collection</h2>
+        <div class="filters" id="filters">
+          <span class="chip active" data-filter="All">All</span>
+          <span class="chip" data-filter="Keyboards">Keyboards</span>
+          <span class="chip" data-filter="Mice">Mice</span>
+          <span class="chip" data-filter="Headsets">Headsets</span>
+          <span class="chip" data-filter="Monitors">Monitors</span>
+          <span class="chip" data-filter="Storage">Storage</span>
+          <span class="chip" data-filter="Accessories">Accessories</span>
+        </div>
+      </div>
+      <div class="grid" id="productGrid"></div>
+    </section>
+
+    <section class="section">
+      <div class="story">
+        <h2>Our Story</h2>
+        <p>For more than a decade, TechGear has curated computer accessories that elevate how people play, create, and work. We blend performance with design — selecting reliable, tested gear that feels great to use day after day.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Get in Touch</h2>
+      <div class="contact">
+        <div class="tile">
+          <h3>Visit Us</h3>
+          <p>123 Silicon Avenue, Suite 404<br/>San Jose, CA 95131</p>
+        </div>
+        <div class="tile">
+          <h3>Call Us</h3>
+          <p>+1 (555) 987-6543</p>
+        </div>
+        <div class="tile">
+          <h3>Email Us</h3>
+          <p>support@techgearstore.com</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-panel" id="cartPanel" aria-label="Shopping cart" aria-live="polite">
+    <div class="cart-header">
+      <strong>Shopping Cart</strong>
+      <button class="btn btn-outline" id="closeCart">Close</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="checkout">
+      <div class="row"><span>Items</span><strong id="cartItemsCount">0</strong></div>
+      <div class="row"><span>Subtotal</span><strong id="cartSubtotal">$0.00</strong></div>
+      <button class="btn btn-primary" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:8px">
+          <div class="brand-logo" aria-hidden="true"></div>
+          <span>TechGear Store</span>
+        </div>
+        <div>Performance accessories for every workflow.</div>
+      </div>
+      <div>
+        <strong style="color:var(--text)">Quick Links</strong>
+        <div style="display:grid; gap:6px; margin-top:8px;">
+          <a href="#home">Home</a>
+          <a href="#featured">Products</a>
+          <a href="#categories">Categories</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div>
+        <strong style="color:var(--text)">Categories</strong>
+        <div style="display:grid; gap:6px; margin-top:8px;">
+          <a href="#featured" data-filter-link="Keyboards">Keyboards</a>
+          <a href="#featured" data-filter-link="Mice">Mice</a>
+          <a href="#featured" data-filter-link="Headsets">Headsets</a>
+          <a href="#featured" data-filter-link="Monitors">Monitors</a>
+          <a href="#featured" data-filter-link="Storage">Storage</a>
+          <a href="#featured" data-filter-link="Accessories">Accessories</a>
+        </div>
+      </div>
+      <div>
+        <strong style="color:var(--text)">Newsletter</strong>
+        <div class="newsletter">
+          <input class="input" type="email" placeholder="Enter your email" aria-label="Email address" />
+          <button class="btn btn-outline" id="subscribeBtn">Subscribe</button>
+          <small id="subscribeMsg" aria-live="polite"></small>
+        </div>
+      </div>
+    </div>
+    <div class="container" style="margin-top:16px; color:var(--muted)">© 2025 TechGear Store. All rights reserved.</div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
+
+
